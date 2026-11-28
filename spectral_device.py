@@ -3,8 +3,11 @@
 # Spectral Device 1.0 | The Complete Benchtop Spectral Computer (Digital Twin)
 # Robert W. Jones | CornfieldLabs LLC | November 2026
 # Original: Foundations of the Spectral Computer (Oct 2025), DOI 10.17605/OSF.IO/4VPUF
-# Research lineage: The Jones Spectral Order Cone; Beyond the Jones Spectral
-#   Order Cone; The Last Front (Aug 2026); Zero Phi: Memory Without Optimization.
+# RESEARCH LINEAGE
+#   Foundations of the Spectral Computer (October 2025)
+#   DOI: 10.17605/OSF.IO/4VPUF
+#   Zero Phi: Memory Without Optimization
+#   Spectral Device 1.0 (November 2026)
 # Copyright 2026 Robert W. Jones and CornfieldLabs LLC.
 # SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 # Required Notice: Copyright 2026 Robert W. Jones and CornfieldLabs LLC.
